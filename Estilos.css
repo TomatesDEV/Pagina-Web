@@ -17,7 +17,7 @@ p{
 
 body{
     margin: 0;
-    font-family: 'roboto', 'sans-serif';
+    font-family: "Georia", serif;
     background-color: #2B2B28;
 }
 
@@ -57,6 +57,7 @@ header .logo{
      font-size: 1.6em;
 
 }
+
 header .container{
     display: flex;
     flex-direction: column;
@@ -100,6 +101,23 @@ header a:hover{
     background-position: center center;
 }
 
+#hero h1{
+    font-size: 0px;
+    margin-bottom: 0px;
+}
+
+.subHero {
+    text-align: center;
+    font-size: 1.2rem;
+    color: silver;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-top: 0;
+    margin-bottom: 40px;
+    line-height: 1.4;
+}
+
 #Quienes-Somos{
     
 }
@@ -109,6 +127,7 @@ header a:hover{
     padding: 200px 12px;
 
 }
+
 #Descargas{
     background-color: rgba(30,30,30);
     color: white;
@@ -240,6 +259,42 @@ footer .Redes{
         background-position: center center;
         height: 500px;
         width: 550px;
+        border-radius: 15px;
+    }
+
+        .mensaje{
+        text-align: left;
+        font-size: 1.2rem;
+        color: silver;
+        margin-top: 10px;
+        margin-bottom: 40px;
+        max-width: 600px;
+        margin-top: 0;
+        margin-bottom: 40px;
+        line-height: 1.4;
+    }
+        
+        .faq {
+            margin-top: 0px;
+    }
+
+        .faq-item {
+            padding: 8px 0;
+            margin-top: 0%;
+    }
+
+        .faq-pregunta{
+            font-size: 1.2rem;
+            color: #D7C6A3;
+            font-weight: 500;
+            margin-top: 0%;
+            margin-bottom: 0%;
+    }
+
+        .faq-respuesta{
+            margin-top: 4px;
+            color: silver;
+            line-height: 1.6;
     }
 
     #Preguntas .container{
@@ -263,12 +318,23 @@ footer .Redes{
             0deg,
             rgba(0,0,0,0.5),
             rgba(0,0,0,0.5)
-        ), url("Media/Mac.webp");
+        ), url("Media/par.jpg");
         background-size: cover;
         background-position: center center;
         height: 500px;
         width: 550px;
+        border-radius: 15px;
     }
+    a{
+        color: #D7C6A3;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    a:hover {
+        color: #A7B8A3;
+    }
+
   
     }
 
